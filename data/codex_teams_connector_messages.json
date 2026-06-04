@@ -1,0 +1,134 @@
+{
+  "description": "Codex Teams connector-like normalized fixture. Actual connector tool output is structured data exposed to the model, with canonical fetch paths and normalized chat/channel metadata.",
+  "source_shape": "codex-teams-connector-normalized-like",
+  "items": [
+    {
+      "path": "/chats/acme-impl-chat/messages/acme-impl-2026-05-27-2230-1",
+      "container": {
+        "type": "chat",
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "chatId": "acme-impl-chat",
+        "topic": "Acme Implementation"
+      },
+      "message": {
+        "id": "acme-impl-2026-05-27-2230-1",
+        "sent_at": "2026-05-27T22:30:00Z",
+        "sender_name": "Noah Alex",
+        "sender_email": "noah@example.com",
+        "text": "I will send the integration checklist before tomorrow's SSO discussion.",
+        "importance": "normal"
+      }
+    },
+    {
+      "path": "/chats/acme-impl-chat/messages/acme-impl-2026-05-28-1500-1",
+      "container": {
+        "type": "chat",
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "chatId": "acme-impl-chat",
+        "topic": "Acme Implementation"
+      },
+      "message": {
+        "id": "acme-impl-2026-05-28-1500-1",
+        "sent_at": "2026-05-28T15:00:00Z",
+        "sender_name": "Noah Alex",
+        "sender_email": "noah@example.com",
+        "text": "The SSO redirect mismatch is still the blocker for the pilot. This is the item we need resolved before the June 15 launch.",
+        "importance": "high"
+      }
+    },
+    {
+      "path": "/chats/acme-impl-chat/messages/acme-impl-2026-05-28-1504-1",
+      "container": {
+        "type": "chat",
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "chatId": "acme-impl-chat",
+        "topic": "Acme Implementation"
+      },
+      "message": {
+        "id": "acme-impl-2026-05-28-1504-1",
+        "sent_at": "2026-05-28T15:04:00Z",
+        "sender_name": "Priya Shah",
+        "sender_email": "priya@example.com",
+        "text": "I own the vendor follow-up. Target is June 14 for confirmation, so the pilot can still start June 15.",
+        "importance": "normal"
+      }
+    },
+    {
+      "path": "/chats/acme-impl-chat/messages/acme-impl-2026-05-28-1508-1",
+      "container": {
+        "type": "chat",
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "chatId": "acme-impl-chat",
+        "topic": "Acme Implementation"
+      },
+      "message": {
+        "id": "acme-impl-2026-05-28-1508-1",
+        "sent_at": "2026-05-28T15:08:00Z",
+        "sender_name": "Evan Chen",
+        "sender_email": "evan@example.com",
+        "text": "Risk is schedule impact if SSO is not resolved. No scope change yet.",
+        "importance": "normal",
+        "edited_at": "2026-05-28T15:09:10Z"
+      }
+    },
+    {
+      "path": "/teams/acme-team/channels/pricing/messages/acme-pricing-2026-05-28-1600-1",
+      "container": {
+        "type": "channel",
+        "projectId": "acme",
+        "conversationId": "acme-pricing",
+        "teamId": "acme-team",
+        "channelId": "pricing",
+        "topic": "Acme Pricing Review"
+      },
+      "message": {
+        "id": "acme-pricing-2026-05-28-1600-1",
+        "sent_at": "2026-05-28T16:00:00Z",
+        "sender_name": "Maya Ortiz",
+        "sender_email": "maya@example.com",
+        "text": "Decision: pricing model review is postponed until finance sends margin data. This is unrelated to the SSO pilot blocker.",
+        "importance": "normal"
+      }
+    },
+    {
+      "path": "/chats/bankco-mapping-chat/messages/bankco-map-2026-05-28-1502-1",
+      "container": {
+        "type": "chat",
+        "projectId": "bankco",
+        "conversationId": "bankco-mapping",
+        "chatId": "bankco-mapping-chat",
+        "topic": "BankCo Mapping"
+      },
+      "message": {
+        "id": "bankco-map-2026-05-28-1502-1",
+        "sent_at": "2026-05-28T15:02:00Z",
+        "sender_name": "Jacob Lakritz",
+        "sender_email": "jacob@example.com",
+        "text": "BankCo mapping discussion focused on hotel credit assessment fields and spread statement values.",
+        "importance": "normal"
+      }
+    },
+    {
+      "path": "/chats/acme-impl-chat/messages/acme-impl-2026-05-29-1505-1",
+      "container": {
+        "type": "chat",
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "chatId": "acme-impl-chat",
+        "topic": "Acme Implementation"
+      },
+      "message": {
+        "id": "acme-impl-2026-05-29-1505-1",
+        "sent_at": "2026-05-29T15:05:00Z",
+        "sender_name": "Priya Shah",
+        "sender_email": "priya@example.com",
+        "text": "Vendor confirmed the redirect fix this morning. Decision: keep release one limited to intake triage and exception review.",
+        "importance": "normal"
+      }
+    }
+  ]
+}

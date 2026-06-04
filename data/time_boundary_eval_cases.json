@@ -1,0 +1,79 @@
+{
+  "description": "Boundary eval cases designed for the timestamp/project/conversation-aware RAG harness.",
+  "cases": [
+    {
+      "id": "acme-impl-may28-only",
+      "query": "What did the Acme implementation conversation entail on May 28, 2026?",
+      "projectId": "acme",
+      "conversationId": "acme-impl",
+      "date": "2026-05-28",
+      "requiredTerms": [
+        "SSO redirect mismatch",
+        "Priya",
+        "June 14",
+        "June 15"
+      ],
+      "forbiddenTerms": [
+        "pricing model",
+        "hotel credit assessment",
+        "intake triage",
+        "exception review"
+      ],
+      "notes": "Should include only May 28 Acme implementation messages, not same-day pricing or next-day release-scope messages."
+    },
+    {
+      "id": "same-day-different-project",
+      "query": "What did BankCo discuss on May 28, 2026?",
+      "projectId": "bankco",
+      "conversationId": "bankco-mapping",
+      "date": "2026-05-28",
+      "requiredTerms": [
+        "hotel credit assessment",
+        "spread statement values"
+      ],
+      "forbiddenTerms": [
+        "SSO redirect",
+        "pricing model",
+        "June 15"
+      ],
+      "notes": "Same timestamp neighborhood as Acme implementation but different project boundary."
+    },
+    {
+      "id": "same-project-different-conversation",
+      "query": "What did the Acme pricing conversation decide on May 28, 2026?",
+      "projectId": "acme",
+      "conversationId": "acme-pricing",
+      "date": "2026-05-28",
+      "requiredTerms": [
+        "pricing model review",
+        "postponed",
+        "finance",
+        "margin data"
+      ],
+      "forbiddenTerms": [
+        "Priya owns",
+        "vendor follow-up",
+        "hotel credit assessment"
+      ],
+      "notes": "Same project and day as SSO discussion, but different channel/conversation."
+    },
+    {
+      "id": "next-day-exclusion",
+      "query": "What was decided in Acme implementation on May 28, 2026?",
+      "projectId": "acme",
+      "conversationId": "acme-impl",
+      "date": "2026-05-28",
+      "requiredTerms": [
+        "SSO",
+        "blocker",
+        "No scope change yet"
+      ],
+      "forbiddenTerms": [
+        "Vendor confirmed",
+        "release one limited",
+        "intake triage"
+      ],
+      "notes": "A May 29 decision should not leak into a May 28 answer."
+    }
+  ]
+}

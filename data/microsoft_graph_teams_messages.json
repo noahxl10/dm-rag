@@ -1,0 +1,290 @@
+{
+  "description": "Microsoft Graph-style Teams chat/channel message fixtures. Graph API responses are JSON objects, commonly with @odata.context and value arrays. Bodies are often HTML.",
+  "source_shape": "microsoft-graph-like",
+  "retrieval_notes": [
+    "Use createdDateTime as the event timestamp for message chronology.",
+    "Use lastModifiedDateTime or lastEditedDateTime for sync/update detection, not event chronology.",
+    "Use chatId/channelIdentity to preserve conversation boundaries.",
+    "Strip body.content HTML before chunking, but keep raw body for audit."
+  ],
+  "responses": [
+    {
+      "endpoint": "/chats/acme-impl-chat/messages",
+      "conversation": {
+        "projectId": "acme",
+        "conversationId": "acme-impl",
+        "kind": "chat",
+        "topic": "Acme Implementation"
+      },
+      "raw": {
+        "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#chats('acme-impl-chat')/messages",
+        "value": [
+          {
+            "id": "acme-impl-2026-05-27-2230-1",
+            "replyToId": null,
+            "etag": "1748385000000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-27T22:30:00Z",
+            "lastModifiedDateTime": "2026-05-27T22:30:03Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "acme-impl-chat",
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-impl-chat/acme-impl-2026-05-27-2230-1",
+            "from": {
+              "user": {
+                "id": "u-noah",
+                "displayName": "Noah Alex",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>I will send the integration checklist before tomorrow's SSO discussion.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": []
+          },
+          {
+            "id": "acme-impl-2026-05-28-1500-1",
+            "replyToId": null,
+            "etag": "1748444400000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-28T15:00:00Z",
+            "lastModifiedDateTime": "2026-05-28T15:00:02Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "acme-impl-chat",
+            "importance": "high",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-impl-chat/acme-impl-2026-05-28-1500-1",
+            "from": {
+              "user": {
+                "id": "u-noah",
+                "displayName": "Noah Alex",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>The SSO redirect mismatch is still the blocker for the pilot. This is the item we need resolved before the June 15 launch.</p>"
+            },
+            "attachments": [],
+            "mentions": [
+              {
+                "id": 0,
+                "mentionText": "Priya Shah",
+                "mentioned": {
+                  "user": {
+                    "id": "u-priya",
+                    "displayName": "Priya Shah"
+                  }
+                }
+              }
+            ],
+            "reactions": []
+          },
+          {
+            "id": "acme-impl-2026-05-28-1504-1",
+            "replyToId": "acme-impl-2026-05-28-1500-1",
+            "etag": "1748444640000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-28T15:04:00Z",
+            "lastModifiedDateTime": "2026-05-28T15:04:05Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "acme-impl-chat",
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-impl-chat/acme-impl-2026-05-28-1504-1",
+            "from": {
+              "user": {
+                "id": "u-priya",
+                "displayName": "Priya Shah",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>I own the vendor follow-up. Target is June 14 for confirmation, so the pilot can still start June 15.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": [
+              {
+                "reactionType": "like",
+                "createdDateTime": "2026-05-28T15:05:11Z",
+                "user": {
+                  "user": {
+                    "id": "u-noah",
+                    "displayName": "Noah Alex"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "acme-impl-2026-05-28-1508-1",
+            "replyToId": "acme-impl-2026-05-28-1500-1",
+            "etag": "1748444880000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-28T15:08:00Z",
+            "lastModifiedDateTime": "2026-05-28T15:09:10Z",
+            "lastEditedDateTime": "2026-05-28T15:09:10Z",
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "acme-impl-chat",
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-impl-chat/acme-impl-2026-05-28-1508-1",
+            "from": {
+              "user": {
+                "id": "u-evan",
+                "displayName": "Evan Chen",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>Risk is schedule impact if SSO is not resolved. No scope change yet.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": []
+          },
+          {
+            "id": "acme-impl-2026-05-29-1505-1",
+            "replyToId": null,
+            "etag": "1748531100000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-29T15:05:00Z",
+            "lastModifiedDateTime": "2026-05-29T15:05:01Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "acme-impl-chat",
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-impl-chat/acme-impl-2026-05-29-1505-1",
+            "from": {
+              "user": {
+                "id": "u-priya",
+                "displayName": "Priya Shah",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>Vendor confirmed the redirect fix this morning. Decision: keep release one limited to intake triage and exception review.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": []
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "/teams/acme-team/channels/pricing/messages",
+      "conversation": {
+        "projectId": "acme",
+        "conversationId": "acme-pricing",
+        "kind": "channel",
+        "topic": "Acme Pricing Review"
+      },
+      "raw": {
+        "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#teams('acme-team')/channels('pricing')/messages",
+        "value": [
+          {
+            "id": "acme-pricing-2026-05-28-1600-1",
+            "replyToId": null,
+            "etag": "1748448000000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-28T16:00:00Z",
+            "lastModifiedDateTime": "2026-05-28T16:00:00Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": "Pricing model review",
+            "summary": null,
+            "chatId": null,
+            "channelIdentity": {
+              "teamId": "acme-team",
+              "channelId": "pricing"
+            },
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/acme-team/pricing/acme-pricing-2026-05-28-1600-1",
+            "from": {
+              "user": {
+                "id": "u-maya",
+                "displayName": "Maya Ortiz",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>Decision: pricing model review is postponed until finance sends margin data. This is unrelated to the SSO pilot blocker.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": []
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "/chats/bankco-mapping-chat/messages",
+      "conversation": {
+        "projectId": "bankco",
+        "conversationId": "bankco-mapping",
+        "kind": "chat",
+        "topic": "BankCo Mapping"
+      },
+      "raw": {
+        "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#chats('bankco-mapping-chat')/messages",
+        "value": [
+          {
+            "id": "bankco-map-2026-05-28-1502-1",
+            "replyToId": null,
+            "etag": "1748444520000",
+            "messageType": "message",
+            "createdDateTime": "2026-05-28T15:02:00Z",
+            "lastModifiedDateTime": "2026-05-28T15:02:02Z",
+            "lastEditedDateTime": null,
+            "deletedDateTime": null,
+            "subject": null,
+            "summary": null,
+            "chatId": "bankco-mapping-chat",
+            "importance": "normal",
+            "locale": "en-us",
+            "webUrl": "https://teams.microsoft.com/l/message/bankco-mapping-chat/bankco-map-2026-05-28-1502-1",
+            "from": {
+              "user": {
+                "id": "u-jacob",
+                "displayName": "Jacob Lakritz",
+                "userIdentityType": "aadUser"
+              }
+            },
+            "body": {
+              "contentType": "html",
+              "content": "<p>BankCo mapping discussion focused on hotel credit assessment fields and spread statement values.</p>"
+            },
+            "attachments": [],
+            "mentions": [],
+            "reactions": []
+          }
+        ]
+      }
+    }
+  ]
+}
