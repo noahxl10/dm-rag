@@ -29,6 +29,7 @@ class _FactExtractionResponse(BaseModel):
     facts: list[_FactDraft] = Field(default_factory=list)
 
 
+# Potentially add provider-agnostic support here for better support
 class OpenAIFactExtractor:
     def __init__(self, *, model: str | None = None, client: OpenAI | None = None) -> None:
         load_dotenv()

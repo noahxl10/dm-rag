@@ -40,7 +40,21 @@ class TemporalFact(BaseModel):
 
     def as_sentence(self) -> str:
         return f"{self.subject} {self.relation} {self.object} @ {self.occurred_at.date()}"
-
+    
+    def __repr__(self) -> str:
+        return f"""
+                id : {self.id}
+                subject : {self.subject} 
+                relation : {self.relation}
+                object : {self.object}
+                occurred_at : {self.occurred_at}
+                project_id : {self.project_id}
+                conversation_id : {self.conversation_id}
+                chunk_id : {self.chunk_id}
+                evidence : {self.evidence} \n
+                AS A SENTENCE:
+                {self.as_sentence()} \n\n
+                """
 
 
 class Message(BaseModel):
